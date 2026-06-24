@@ -1,0 +1,1 @@
+pyramid traingle using c
